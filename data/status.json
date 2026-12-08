@@ -1,1 +1,1 @@
-{"ts":"2026-12-09T01:04","served":21800,"rate":0.5816666666666667,"free":3358,"freeAtTurn":489,"turnDate":"2027-01-03","todayN":0,"weekN":855,"nucaFresh":false,"errors":[],"alerts":[],"diffs":[]}
+{"ts":"2026-12-09T01:05","served":32800,"rate":0.5816666666666667,"free":3358,"freeAtTurn":3358,"turnDate":"2026-12-09","todayN":0,"weekN":855,"nucaFresh":true,"nucaTotal":3331,"errors":[],"alerts":["NUCA has reached serial 32,800 — your serial 26,733 is close."],"diffs":["سفنكسالجديده: NUCA 209 vs Madinty 1"]}
